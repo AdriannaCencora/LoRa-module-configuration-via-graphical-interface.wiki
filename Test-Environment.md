@@ -35,3 +35,8 @@ AUX ---------------------- GND<br>
 VCC ---------------------- VCC<br>
 GND ---------------------- GND<br>
 
+***
+
+## Test code:<br>
+https://gist.github.com/Sehirone/7c8b49da8318f5d71dc8a38579bb7b7a<br>
+Minimal test code used to send some data from module connected to Raspberry
